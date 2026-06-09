@@ -1,0 +1,17 @@
+[project]
+name = "sepsis-sentinel"
+version = "0.1.0"
+description = "CDSS for the early prediction and management of sepsis"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dice-ml>=0.12",
+    "gradio>=6.17.3",
+    "joblib>=1.5.3",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "scikit-learn>=1.9.0",
+    "shap>=0.52.0",
+]
